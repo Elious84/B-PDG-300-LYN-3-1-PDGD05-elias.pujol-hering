@@ -5,8 +5,7 @@
 ** string_init
 */
 
-#include "../../include/string.h"
-#include <string.h>
+#include "string.h"
 
 void string_init(string_t *this, const char *s)
 {
@@ -16,4 +15,7 @@ void string_init(string_t *this, const char *s)
     this->assign_s = &assign_s;
     this->append_c = &append_c;
     this->append_s = &append_s;
+    this->length = &length;
+    this->compare_c = &compare_c;
+    this->compare_s = &compare_s;
 }

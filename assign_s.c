@@ -5,9 +5,7 @@
 ** assign_s
 */
 
-#include "../../include/string.h"
-#include <stdlib.h>
-#include <string.h>
+#include "string.h"
 
 void assign_s(string_t *this, const string_t *str)
 {

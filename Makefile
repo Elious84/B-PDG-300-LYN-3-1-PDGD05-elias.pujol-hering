@@ -5,19 +5,22 @@
 ## Makefile
 ##
 
-SRC	=  my/string_destroy.c \
-		my/string_init.c \
-		my/assign_c.c \
-		my/assign_s.c \
-		my/append_c.c \
-		my/append_s.c \
-		my/at.c \
-		my/clear.c \
+SRC	=  string_destroy.c \
+		string_init.c \
+		assign_c.c \
+		assign_s.c \
+		append_c.c \
+		append_s.c \
+		at.c \
+		length.c \
+		clear.c \
+		compare_s.c \
+		compare_c.c \
 
-INC_DIR = ./include
+INC_DIR = ./
 CFLAGS = -Wall -I ${INC_DIR}
 OBJ = ${SRC:.c=.o}
-NAME = libmy.a
+NAME = libstring.a
 
 all: $(NAME)
 

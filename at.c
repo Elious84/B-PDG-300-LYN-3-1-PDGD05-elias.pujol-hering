@@ -5,10 +5,8 @@
 ** at
 */
 
-#include "../../include/string.h"
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
+#include "string.h"
+
 
 char at(const string_t *this, size_t pos)
 {

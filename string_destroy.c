@@ -5,8 +5,7 @@
 ** string_destroy
 */
 
-#include "../../include/string.h"
-#include <stdlib.h>
+#include "string.h"
 
 void string_destroy(string_t *this)
 {

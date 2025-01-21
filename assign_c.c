@@ -5,9 +5,7 @@
 ** assign_c
 */
 
-#include "../../include/string.h"
-#include <stdlib.h>
-#include <string.h>
+#include "string.h"
 
 void assign_c(string_t *this, const char *s)
 {

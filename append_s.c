@@ -5,9 +5,7 @@
 ** assign_s
 */
 
-#include "../../include/string.h"
-#include <string.h>
-#include <threads.h>
+#include "string.h"
 
 void append_c(string_t *this, const char *ap)
 {
