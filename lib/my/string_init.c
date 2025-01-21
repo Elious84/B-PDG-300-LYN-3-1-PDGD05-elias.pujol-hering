@@ -1,0 +1,18 @@
+/*
+** EPITECH PROJECT, 2025
+** B-PDG-300-LYN-3-1-PDGD05-elias.pujol-hering
+** File description:
+** string_init
+*/
+
+#include "../../include/string.h"
+#include <string.h>
+
+void string_init(string_t *this, const char *s)
+{
+    this->str = strdup(s);
+    this->assign_c = &assign_c;
+    this->assign_s = &assign_s;
+    this->append_c = &append_c;
+    this->append_s = &append_s;
+}
