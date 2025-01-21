@@ -11,5 +11,5 @@
 
 void append_c(string_t *this, const char *ap)
 {
-    this->str = strcat(this->str,ap);
+    this->str = strcat(this->str, ap);
 }

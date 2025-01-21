@@ -11,6 +11,7 @@
 void string_init(string_t *this, const char *s)
 {
     this->str = strdup(s);
+    this->at = &at;
     this->assign_c = &assign_c;
     this->assign_s = &assign_s;
     this->append_c = &append_c;

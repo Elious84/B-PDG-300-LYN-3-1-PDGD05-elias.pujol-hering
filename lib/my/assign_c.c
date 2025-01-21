@@ -16,7 +16,6 @@ void assign_c(string_t *this, const char *s)
     }
     free(this->str);
     this->str = NULL;
-
     if (s != NULL) {
         this->str = strdup(s);
     }
