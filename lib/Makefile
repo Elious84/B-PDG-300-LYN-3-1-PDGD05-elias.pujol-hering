@@ -12,6 +12,7 @@ SRC	=  my/string_destroy.c \
 		my/append_c.c \
 		my/append_s.c \
 		my/at.c \
+		my/clear.c \
 
 INC_DIR = ./include
 CFLAGS = -Wall -I ${INC_DIR}

@@ -17,6 +17,7 @@ typedef struct string_t {
     void (*assign_s)(struct string_t *, const struct string_t *);
     void (*append_s)(struct string_t *, const struct string_t *);
     void (*append_c)(struct string_t *, const char *);
+    void (*clear)(struct string_t *);
     char (*at)(const struct string_t *, size_t);
 } string_t;
 
@@ -25,6 +26,8 @@ void string_destroy(string_t *this);
 
 void assign_s(string_t *this, const string_t *str);
 void assign_c(string_t *this, const char *s);
+
+void clear(string_t *this);
 
 void append_s(string_t *this, const string_t *ap);
 void append_c(string_t *this, const char *ap);
