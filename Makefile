@@ -16,7 +16,13 @@ SRC	=  string_destroy.c \
 		clear.c \
 		compare_s.c \
 		compare_c.c \
-		copy.c
+		copy.c \
+		c_str.c \
+		empty.c \
+		find_c.c \
+		find_s.c \
+		insert_c.c \
+		insert_s.c \
 
 INC_DIR = ./
 CFLAGS = -Wall -I ${INC_DIR}

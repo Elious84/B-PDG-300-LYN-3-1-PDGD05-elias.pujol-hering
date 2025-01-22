@@ -7,13 +7,16 @@
 
 #include "string.h"
 
+
 void assign_c(string_t *this, const char *s)
 {
     if (this == NULL) {
         return;
     }
-    free(this->str);
-    this->str = NULL;
+    if (this->str != NULL) {
+        free(this->str);
+        this->str = NULL;
+    }
     if (s != NULL) {
         this->str = strdup(s);
     }

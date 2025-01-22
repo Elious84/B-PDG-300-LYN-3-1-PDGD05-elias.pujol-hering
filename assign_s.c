@@ -9,9 +9,12 @@
 
 void assign_s(string_t *this, const string_t *str)
 {
-    free(this->str);
-    this->str = NULL;
-    if (str->str) {
-        this->str = strdup(str->str);
+    if (this == NULL || str == NULL) {
+        return;
     }
+    if (this->str != NULL) {
+        free(this->str);
+        this->str = NULL;
+    }
+    this->str = strdup(str->str);
 }

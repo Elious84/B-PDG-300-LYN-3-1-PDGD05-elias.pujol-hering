@@ -7,9 +7,22 @@
 
 #include "string.h"
 
+
+void string_init_2(string_t *this, const char *s)
+{
+    this->find_c = &find_c;
+    this->find_s = &find_s;
+}
+
 void string_init(string_t *this, const char *s)
 {
-    this->str = strdup(s);
+    if (this == NULL)
+        return;
+    if (s != NULL) {
+        this->str = strdup(s);
+    } else {
+        this->str = NULL;
+    }
     this->at = &at;
     this->assign_c = &assign_c;
     this->assign_s = &assign_s;
@@ -19,4 +32,8 @@ void string_init(string_t *this, const char *s)
     this->compare_c = &compare_c;
     this->compare_s = &compare_s;
     this->copy = &copy;
+    this->clear = &clear;
+    this->c_str = &c_str;
+    this->empty = &empty;
+    string_init_2(this, s);
 }

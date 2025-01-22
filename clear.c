@@ -7,9 +7,11 @@
 
 #include "string.h"
 
-
 void clear(string_t *this)
 {
+    if (this == NULL) {
+        return;
+    }
     string_destroy(this);
     this->str = NULL;
 }

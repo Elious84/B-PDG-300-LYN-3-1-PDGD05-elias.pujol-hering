@@ -9,10 +9,8 @@
 
 int length(const string_t *this)
 {
-    int a = 0;
     if (this->str == NULL) {
-        return a;
+        return 0;
     }
-    a = strlen(this->str);
-    return a;
+    return strlen(this->str);
 }

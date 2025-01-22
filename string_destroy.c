@@ -9,6 +9,8 @@
 
 void string_destroy(string_t *this)
 {
-    this->str = NULL;
-    free(this->str);
+    if (this->str != NULL) {
+        free(this->str);
+        this->str = NULL;
+    }
 }
