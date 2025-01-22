@@ -23,6 +23,7 @@ SRC	=  string_destroy.c \
 		find_s.c \
 		insert_c.c \
 		insert_s.c \
+		to_int.c \
 
 INC_DIR = ./
 CFLAGS = -Wall -I ${INC_DIR}

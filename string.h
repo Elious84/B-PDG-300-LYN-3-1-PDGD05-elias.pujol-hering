@@ -30,6 +30,7 @@ typedef struct string_t {
     int (*find_s)(const struct string_t *, const struct string_t *, size_t);
     void (*insert_c)(struct string_t *, size_t, const char *);
     void (*insert_s)(struct string_t *, size_t, const struct string_t *);
+    int (*to_int)(const struct string_t *);
 } string_t;
 
 void string_init(string_t *this, const char *s);
@@ -63,5 +64,7 @@ int find_s(const string_t *this, const string_t *str, size_t pos);
 
 void insert_c(string_t *this, size_t pos, const char *str);
 void insert_s(string_t *this, size_t pos, const string_t *str);
+
+int to_int(const string_t *this);
 
 #endif
