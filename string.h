@@ -34,6 +34,7 @@ typedef struct string_t {
     char **(*split_c)(const struct string_t *, char);
     struct string_t **(*split_s)(const struct string_t *, char);
     void (*print)(const struct string_t *);
+    void (*join_c)(struct string_t *, char, const char *);
 } string_t;
 
 void string_init(string_t *this, const char *s);
@@ -74,5 +75,7 @@ char **split_c(const string_t *this, char separator);
 string_t **split_s(const string_t *this, char separator);
 
 void print(const string_t *this);
+
+void join_c(string_t *this, char delim, const char *const *array);
 
 #endif
