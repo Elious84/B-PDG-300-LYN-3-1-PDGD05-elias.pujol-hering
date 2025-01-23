@@ -6,15 +6,18 @@
 */
 
 #include "string.h"
+#include <stdlib.h>
 
 void insert_s(string_t *this, size_t pos, const string_t *str)
 {
-    size_t str_len = strlen(str->str);
-    size_t this_len = strlen(this->str);
+    size_t str_len;
+    size_t this_len;
     char *new_str;
 
     if (this == NULL || str == NULL || str->str == NULL)
         return;
+    str_len = strlen(str->str);
+    this_len = strlen(this->str);
     if (pos > this_len)
         pos = this_len;
     new_str = (char *) malloc(this_len + str_len + 1);
