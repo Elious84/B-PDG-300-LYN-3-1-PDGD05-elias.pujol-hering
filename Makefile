@@ -28,6 +28,7 @@ SRC	=  string_destroy.c \
 		print.c \
 		split_s.c \
 		join_c.c \
+		join_s.c \
 
 INC_DIR = ./
 CFLAGS = -Wall -I ${INC_DIR}

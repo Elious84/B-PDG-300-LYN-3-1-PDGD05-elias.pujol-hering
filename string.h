@@ -7,10 +7,10 @@
 
 #ifndef STRING_H
     #define STRING_H
-        #include <stdio.h>
-        #include <stdlib.h>
-        #include <string.h>
-        #include <threads.h>
+    #include <stdio.h>
+    #include <stdlib.h>
+    #include <string.h>
+    #include <threads.h>
 
 typedef struct string_t {
     char *str;
@@ -34,7 +34,9 @@ typedef struct string_t {
     char **(*split_c)(const struct string_t *, char);
     struct string_t **(*split_s)(const struct string_t *, char);
     void (*print)(const struct string_t *);
-    void (*join_c)(struct string_t *, char, const char *);
+    void (*join_c)(struct string_t *, char, const char *const *array);
+    void (
+        *join_s)(struct string_t *, char, const struct string_t *const *array);
 } string_t;
 
 void string_init(string_t *this, const char *s);
@@ -77,5 +79,6 @@ string_t **split_s(const string_t *this, char separator);
 void print(const string_t *this);
 
 void join_c(string_t *this, char delim, const char *const *array);
+void join_s(string_t *this, char delim, const string_t *const *array);
 
 #endif

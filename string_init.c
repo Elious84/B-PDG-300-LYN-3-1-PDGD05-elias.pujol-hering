@@ -16,6 +16,8 @@ void string_init_2(string_t *this, const char *s)
     this->split_c = &split_c;
     this->split_s = &split_s;
     this->print = &print;
+    this->join_c = &join_c;
+    this->join_s = &join_s;
 }
 
 void string_init(string_t *this, const char *s)
