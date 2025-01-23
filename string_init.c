@@ -13,6 +13,9 @@ void string_init_2(string_t *this, const char *s)
     this->find_c = &find_c;
     this->find_s = &find_s;
     this->to_int = &to_int;
+    this->split_c = &split_c;
+    this->split_s = &split_s;
+    this->print = &print;
 }
 
 void string_init(string_t *this, const char *s)
